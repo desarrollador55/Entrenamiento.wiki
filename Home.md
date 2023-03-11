@@ -1,39 +1,39 @@
-## Principio Solid
-# 1. Principio de Responsabilidad Única
+# Principio Solid
+## 1. Principio de Responsabilidad Única
 Mantener una única razón de cambio, agrupando cosas por cambio común y separándolas por cambio distinto.
-# 2. Principio de Abierto Cerrado
+## 2. Principio de Abierto Cerrado
 La clase debe ser extendible sin modificarla.
-# 3. Principio de Sustitución de Liskov
+## 3. Principio de Sustitución de Liskov
 Se puede utilizar culquier subclase de un programa sin alterar su funcionalidad.
-# 4. Principio de Segregación de la Interfaz
+## 4. Principio de Segregación de la Interfaz
 Hacer interfaces para un cliente y su necesidad específica.
-# 5. Principio de Inversión de Dependencias
+## 5. Principio de Inversión de Dependencias
 Depender de clases abstractas, no concretas para la flexibilidad.
 
-## Principio de Yagni
+# Principio de Yagni
 "You aren´t gonna need it"
 Desarrollar los elementos necesarios y no pensar en funcionalidades futuras que no son pedidas o necesarias.
 
-## Principio de KISS
+# Principio de KISS
 "Keep it simple, stupid"
 
-## Patrones de Diseño
+# Patrones de Diseño
 Soluciones generales, reutilizables y aplicables a diferentes problemas de diseño de software. Actúan como platillas de solución de problemas.
-# Patrones creacionales -Singleton
-# Patrones estructurales -Decorator
-# Patrones de comportamiento
+## Patrones creacionales -Singleton
+## Patrones estructurales -Decorator
+## Patrones de comportamiento
 
-## Clases abstractas
+# Clases abstractas
 Clase de la cual no se crean instancias, su única función es para que otras clases hereden ciertos parámetros o métodos.
 
-## Interfaces c#
+# Interfaces c#
 Sirve de manera similar a una clase abstracta, heredando métodos, pero esta solo define métodos abstractos, además de poder extenderse de otras interfaces mientras que una clase abstracta no puede heredar de otra.
 
-## Objetos estáticos
+# Objetos estáticos
 Son aquellos de los cuales no hay instancias, sino que solo sirven para definir un valor o características determinadas.
 
-## Métodos de extensión
+# Métodos de extensión
 Métodos estáticos que aplican o generan nuevos métodos existentes sin modificar el método original.
 
-## Lenguaje Markdown
+# Lenguaje Markdown
 Lenguaje de marcado o escritura, que convierte texto simple a html.
