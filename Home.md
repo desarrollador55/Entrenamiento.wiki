@@ -38,11 +38,11 @@ Métodos estáticos que aplican o generan nuevos métodos existentes sin modific
 # Lenguaje Markdown
 Lenguaje de marcado o escritura, que convierte texto simple a html.
 
-#ORM
+# ORM
 Mapeo objeto-relacional. Técnica de programación que usa los principios de Programación Orientada a Objetos y Base de Datos relacional para tratar datos del sistema y poder convertirlos, permitiendo usar elementos como "herencia" y "poliformismo".
 
-#Dapper
+# Dapper
 Es un ORM. Que asigna objetos .NET a una base de datos desde la aplicación, y viceversa. Proporciona métodos de extensión en las conexiones de bases de datos para simplificar las consultas con la base de datos.
 
-#Entity Framework
+# Entity Framework
 ORM Framework. Permite a los desarrolladores trabajar con datos en forma de propiedades y objetos específicos del dominio, como clientes y direcciones de clientes, sin tener que preocuparse por las tablas y columnas de base de datos subyacentes donde se almacenan estos datos
