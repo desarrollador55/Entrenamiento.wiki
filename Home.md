@@ -55,3 +55,20 @@ Patrón de arquitectura que principalmente trata con el View y Model, es decir, 
 
 # DDD
 Domain Driven Design. Conjunto de principios y prácticas enfocadas a la solución de problemas de negocio (Dominio). Se divide en capas la estructura del modelo, donde cada capa actúa como una entidad con sus resposabilidades y parametros, buscando que sean independientes pero trabajen en conjunto para resolver el problema de negocio (conformar el Dominio del software).
+
+# ONION
+Tipo de arquitectura que busca mejorar los conceptos de la arquitectura de capas. Busca establecer una capa de Dominio como la base de todo, y el resto de capas envuelven a la de Dominio que actúa como el centro de todo, con cada capa dependiendo del Dominio. Visualmente las otras capas envuelven al Dominio como una cebolla.
+
+# Arquitectura n-capas(n-layer)
+Tipo de arquitectura que busca dividir las funciones de la aplicación en capas, cada capa posee una función específica y estará sujeta a otra, haciendo peticiones y obteniendo respuestas. Son usadas debido a su simplicidad 
+
+# TDD (Test Driven Development)
+Desarrollo Dirigido por Pruebas. Se basa en diseñar las pruebas primero antes de empezar a codificar.
+
+# BDD (Behavior Driven Development)
+Desarrollo Dirigido por Comportamiento. Desarrollo de software guiado por el TDD, pero enfocado por la Especificación por Ejemplo, donde se hacen métodos y pruebas basados en ejemplos más realistas y específicos que los abstractos.
+
+# Microservicios
+Un tipo de arquitectura de software, basado en poseer muchos servicios pequeños pero que son autonomos e independientes de los demás. Normalmente se usan APIs para crear la comunicación entre los distintos servicios.
+
+
