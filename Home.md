@@ -46,3 +46,12 @@ Es un ORM. Que asigna objetos .NET a una base de datos desde la aplicación, y v
 
 # Entity Framework
 ORM Framework. Permite a los desarrolladores trabajar con datos en forma de propiedades y objetos específicos del dominio, como clientes y direcciones de clientes, sin tener que preocuparse por las tablas y columnas de base de datos subyacentes donde se almacenan estos datos
+
+# MVC (Modelo-Vista-Controlador)
+Es un patrón de Arquitectura de software que separa datos y la lógica del negocio para desarrollar software, usando la reutilización de código y separación de conceptos.
+
+# MVVM
+Patrón de arquitectura que principalmente trata con el View y Model, es decir, la interfaz con la que interactuara el usuario y la lógica detrás de la aplicación. Separando ambas para que funcionen de manera independiente.
+
+# DDD
+Domain Driven Design. Conjunto de principios y prácticas enfocadas a la solución de problemas de negocio (Dominio). Se divide en capas la estructura del modelo, donde cada capa actúa como una entidad con sus resposabilidades y parametros, buscando que sean independientes pero trabajen en conjunto para resolver el problema de negocio (conformar el Dominio del software).
