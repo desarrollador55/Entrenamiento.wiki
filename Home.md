@@ -71,4 +71,14 @@ Desarrollo Dirigido por Comportamiento. Desarrollo de software guiado por el TDD
 # Microservicios
 Un tipo de arquitectura de software, basado en poseer muchos servicios pequeños pero que son autonomos e independientes de los demás. Normalmente se usan APIs para crear la comunicación entre los distintos servicios.
 
-
+# Verbos Http 
+## Get 
+Recuperar información de un recurso.
+## Put
+Reemplazar/Actualizar informacion.
+## Post
+Crear un recurso.
+## Delete 
+Eliminar/Suprimir un recurso identificado en la URL.
+## Head
+Encabezado, no utiliza el cuerpo de datos.
