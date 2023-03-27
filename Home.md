@@ -82,3 +82,18 @@ Crear un recurso.
 Eliminar/Suprimir un recurso identificado en la URL.
 ## Head
 Encabezado, no utiliza el cuerpo de datos.
+
+# Concurrencia de Datos
+Capacidad de los Sistemas de Administración de Base de Datos, de permitir que múltiples procesos sean ejecutados al mismo tiempo, y que tambien puedan interactuar entre sí.
+
+# Inyeccion de Dependencias
+Patrón de diseño orientado a objetos, en el que se suministran objetos a una clase en lugar de ser la propia clase la que cree dichos objetos.
+
+# Ciclos de vida de Inyeccion de Dependencias (NetCore)
+
+## Transient
+Se crean multiples instancias de un objeto cada vez que es solicitado, pero cada instancia es eliminada poco después de su uso.
+## Scoped
+Aplica de manera similar a Transient pero en una escala mayor, con menos instancias generadas pero que se usan por más tiempo.
+## Singleton
+Se crea una unica instancia que se usa a lo largo de toda la aplicacion.
