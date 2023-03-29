@@ -97,3 +97,11 @@ Se crean multiples instancias de un objeto cada vez que es solicitado, pero cada
 Aplica de manera similar a Transient pero en una escala mayor, con menos instancias generadas pero que se usan por más tiempo.
 ## Singleton
 Se crea una unica instancia que se usa a lo largo de toda la aplicacion.
+
+# JWT (JSON Web Token)
+Es un estándar para transmitir información de forma segura en internet, por medio de archivos en formato JSON. En API es un objeto de JSON (notación de objeto de JavaScript), una herramienta de estándar abierto cuyo objetivo es establecer una transmisión de información entre dos o más campos.
+
+# Async 
+Cuando se llama a una función async, esta devuelve un elemento [Promise], cuando la función async devuelve un valor, Promise se resolverá con el valor devuelto. Si la función async genera una excepción o algún valor, Promise se rechazará con el valor generado. Se usan cuando tengas una tarea que tome tiempo considerable y debas esperar a que termine
+## Async Await 
+Pausa la ejecución de la función asíncrona y espera la resolución de la Promise pasada y, a continuación, reanuda la ejecución de la función async y devuelve el valor resuelto.
