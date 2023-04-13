@@ -105,3 +105,12 @@ Es un estándar para transmitir información de forma segura en internet, por me
 Cuando se llama a una función async, esta devuelve un elemento [Promise], cuando la función async devuelve un valor, Promise se resolverá con el valor devuelto. Si la función async genera una excepción o algún valor, Promise se rechazará con el valor generado. Se usan cuando tengas una tarea que tome tiempo considerable y debas esperar a que termine
 ## Async Await 
 Pausa la ejecución de la función asíncrona y espera la resolución de la Promise pasada y, a continuación, reanuda la ejecución de la función async y devuelve el valor resuelto.
+
+# Health check
+Middleware y librearías utilizados para reportar el estado de "salud" de un componente de una aplicación, normalmente se usan servicios de monitoreo externos para realizar el análisis de estado o contenedores de Orchestrator. Hay 3 estados que se suelen devolver al realizar el analisis:
+## Healthy
+El estado significa que todo funciona de manera correcta.
+## Unhealthy
+El estado significa que la aplicación no funciona de manera correcta, o de manera parcial.
+## Degrated
+El estado significa que todo se realizo, pero de manera lenta o inestable.
